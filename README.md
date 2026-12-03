@@ -55,6 +55,8 @@ You could seek data in the dissimilar overlapped areas, producing smaller, more 
 Thats ineffective.
 
 The results are better with adjacent pairs, points on a logical <i>Edge</i>.
+Given a non-adjacent, dissimilar, pair, seek the logical edge that must be between them.
+
 The results are even better with multiple adjacencies, like (~A + ~B) & (~A + ~C), a logical <i>Corner</i>.
 The results are even better with a cluster of corners, like (~A + ~B) & (~A + ~C) & (~C + ~D).
 "Better" can be defined as fewer, smaller, dissimilar overlaps, less uncertainty.
