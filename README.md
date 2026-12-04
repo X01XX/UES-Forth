@@ -61,7 +61,7 @@ seek the logical edge(s) that must be between them.
 The results are even better with multiple adjacencies, like (~A + ~B) & (~A + ~C), a logical <i>Corner</i>.
 The results are even better with a cluster of corners, like (~A + ~B) & (~A + ~C) & (~C + ~D).
 "Better" can be defined as fewer, smaller, dissimilar overlaps, less uncertainty.
-Given edges, corners, and corner clusters, can be calculated.
+Given logical edges, corners, and corner clusters, can be calculated.
 
 The corners, above, are ~A + (~B & ~C), ~C + (~A & ~D).  I call A, and C, <i>Anchors</i>.
 Note that I added a corner by adding a single term, ~D. Corner clusters share data.
